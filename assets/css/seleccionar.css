@@ -1,0 +1,98 @@
+
+.carton {
+    border: 2px solid #ccc;
+    border-radius: 10px;
+    padding: 5px;
+    text-align: center;
+    margin: 5px;
+    cursor: pointer;
+}
+
+.carton.selected {
+    background-color: #c1f0c1;
+    border-color: green;
+}
+
+.carton-checkbox {
+    display: none;
+}
+
+.bingo-card {
+    background: linear-gradient(to bottom right, #ffe9c5, #ffd4db);
+    border-radius: 12px;
+    padding: 5px;
+    box-shadow: 0 0 5px #aaa;
+    font-family: 'Arial', sans-serif;
+}
+
+.bingo-header {
+    background: #ff6f61;
+    color: white;
+    padding: 4px;
+    border-radius: 8px 8px 0 0;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.bingo-subheader {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    background: #ffd4db;
+    color: #ff6f61;
+    font-weight: bold;
+    padding: 2px 0;
+}
+
+.bingo-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 4px;
+    margin-top: 2px;
+}
+
+.bingo-cell {
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 8px 0;
+    font-size: 14px;
+    min-width: 30px;
+}
+
+.bingo-cell.empty {
+    background: #ffecf0;
+}
+
+.carton-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 2px;
+    margin-bottom: 4px;
+}
+
+.carton-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 10px;
+    font-weight: bold;
+    margin-top: 5px;
+}
+
+.carton-label {
+    font-size: 16px;
+}
+
+.carton-number {
+    font-size: 24px;
+    color:rgb(7, 7, 7);
+    font-weight: bold;
+}
+
+.carton.ocupado {
+    opacity: 0.5;
+    pointer-events: none;
+    cursor: not-allowed;
+    border: 2px solid #ccc;
+}

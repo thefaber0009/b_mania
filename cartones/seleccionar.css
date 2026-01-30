@@ -1,0 +1,347 @@
+    
+        body, html {
+            height: 100%;
+            margin: 0;
+            background-color: #f1f5f9;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        .navbar {
+            background-color: #0d6efd;
+            padding: 1rem;
+            color: #fff;
+            margin-left: 270px;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        .sidebar {
+            width: 250px;
+            background: linear-gradient(135deg, #0d6efd 0%, #0a58ca 100%);
+            position: fixed;
+            top: 0;
+            left: 0;
+            bottom: 0;
+            padding: 2rem 1rem 1rem 1rem;
+            color: #fff;
+            box-shadow: 4px 0 12px rgba(0, 0, 0, 0.15);
+        }
+
+        .logo {
+            text-align: center;
+            margin-bottom: 1.5rem;
+        }
+
+        .logo img {
+            max-width: 100px;
+            filter: drop-shadow(0 0 5px rgba(255, 255, 255, 0.3));
+        }
+
+        .sala-info {
+            background-color: rgba(255, 255, 255, 0.1);
+            padding: 1.5rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            margin-bottom: 1.5rem;
+        }
+
+        .sala-info h5 {
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+            color: #fff;
+        }
+
+        .sala-info p {
+            color: #e9eef2;
+            font-size: 1.1rem;
+            font-weight: 500;
+        }
+
+        .sala-info hr {
+            border-color: rgba(255, 255, 255, 0.2);
+            margin: 1rem 0;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, #ffffff 0%, #e9eef2 100%);
+            color: #0d6efd;
+            border: none;
+            font-weight: bold;
+            padding: 0.75rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+            transition: all 0.3s;
+        }
+
+        .btn-primary:hover {
+            background: #ffffff;
+            transform: translateY(-3px);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+        }
+
+        .content {
+            margin-left: 270px;
+            padding: 2rem;
+        }
+
+        .content h3 {
+            color: #0d6efd;
+            font-weight: 600;
+            margin-bottom: 1.5rem;
+            position: relative;
+            padding-bottom: 0.5rem;
+        }
+
+        .content h3:after {
+            content: "";
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100px;
+            height: 3px;
+            background: linear-gradient(90deg, #0d6efd, transparent);
+            border-radius: 3px;
+        }
+
+        /* Estilos de los cartones de bingo */
+        .row-cartones {
+            display: flex;
+            flex-wrap: wrap;
+            margin: 0 -10px;
+        }
+
+        .col-carton {
+            width: 20%;
+            padding: 0 10px;
+            margin-bottom: 20px;
+            position: relative;
+        }
+
+        .carton {
+            display: block;
+            width: 100%;
+            padding: 10px;
+            background-color: white;
+            border-radius: 15px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+            transition: transform 0.3s, box-shadow 0.3s;
+            cursor: pointer;
+            position: relative;
+        }
+
+        .carton:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 18px rgba(0, 0, 0, 0.2);
+        }
+
+        .carton.selected {
+            border: 3px solid #0d6efd;
+            box-shadow: 0 0 15px rgba(13, 110, 253, 0.4);
+            transform: scale(1.03);
+        }
+
+        .carton.selected:after {
+            content: "✓";
+            position: absolute;
+            top: -10px;
+            right: -10px;
+            background-color: #0d6efd;
+            color: white;
+            width: 25px;
+            height: 25px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+        }
+
+        /* Estilizado para la tarjeta de bingo */
+        .bingo-card {
+            background: linear-gradient(135deg, #f5f7fa 0%, #e9eef2 100%);
+            border: 2px solid #0d6efd;
+            border-radius: 12px;
+            padding: 8px;
+            width: 100%;
+        }
+
+        .bingo-header {
+            text-align: center;
+            font-size: 1.1rem;
+            font-weight: bold;
+            color: #0d6efd;
+            text-transform: uppercase;
+            margin-bottom: 5px;
+            background: rgba(13, 110, 253, 0.1);
+            border-radius: 6px;
+            padding: 3px 0;
+        }
+
+        .carton-number {
+            font-size: 0.9rem;
+            font-weight: bold;
+            color: #dc3545;
+            background: rgba(220, 53, 69, 0.1);
+            padding: 2px 6px;
+            border-radius: 4px;
+            text-align: center;
+            margin: 5px 0;
+        }
+
+        /* Estilo para las letras BINGO */
+        .bingo-subheader {
+            display: flex;
+            justify-content: space-around;
+            font-weight: bold;
+            margin: 5px 0;
+            color: #0d6efd;
+            font-size: 0.9rem;
+            background: rgba(13, 110, 253, 0.05);
+            border-radius: 6px;
+            padding: 2px 0;
+        }
+
+        /* Cuadrícula de números */
+        .bingo-grid {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 3px;
+        }
+
+        .bingo-cell {
+            background-color: #f8f9fa;
+            border: 1px solid #dee2e6;
+            text-align: center;
+            font-weight: 600;
+            font-size: 0.85rem;
+            padding: 6px 2px;
+            border-radius: 4px;
+            position: relative;
+            transition: all 0.2s;
+            height: 30px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .bingo-cell.empty {
+            background-color: #d1ecf1;
+            color: #0dcaf0;
+        }
+
+        /* Responsividad */
+        @media (max-width: 1400px) {
+            .col-carton {
+                width: 25%;
+            }
+        }
+
+        @media (max-width: 1200px) {
+            .col-carton {
+                width: 33.33%;
+            }
+        }
+
+        @media (max-width: 992px) {
+            .col-carton {
+                width: 33.33%;
+            }
+            .navbar, .content {
+                margin-left: 0;
+            }
+            .sidebar {
+                transform: translateX(-100%);
+                z-index: 1050;
+                transition: transform 0.3s;
+            }
+            .sidebar.show {
+                transform: translateX(0);
+            }
+            .toggle-sidebar {
+                display: block!important;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .col-carton {
+                width: 50%;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .col-carton {
+                width: 100%;
+            }
+        }
+
+        /* Botón para alternar sidebar en móvil */
+        .toggle-sidebar {
+            display: none;
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            z-index: 1100;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background-color: #0d6efd;
+            color: white;
+            border: none;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+            font-size: 1.5rem;
+            line-height: 1;
+        }
+
+        /* Contador de cartones seleccionados */
+        .contador-cartones {
+            position: fixed;
+            bottom: 20px;
+            left: 290px;
+            background: #0d6efd;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 30px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+            font-weight: bold;
+            z-index: 1000;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .contador-cartones .badge {
+            background-color: white;
+            color: #0d6efd;
+            font-size: 1rem;
+            padding: 5px 10px;
+        }
+
+        @media (max-width: 992px) {
+            .contador-cartones {
+                left: 20px;
+            }
+        }
+
+        /* Estilo para resumen de compra */
+        .resumen-compra {
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+            padding: 20px;
+            margin-top: 20px;
+        }
+
+        .carton-preview {
+            background-color: #f8f9fa;
+            border-radius: 10px;
+            padding: 12px;
+            margin-bottom: 10px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-left: 4px solid #0d6efd;
+        }
+    

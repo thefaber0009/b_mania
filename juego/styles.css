@@ -1,0 +1,309 @@
+
+        :root {
+            --primary-color: #3f51b5;
+            --accent-color: #ff4081;
+            --success-color: #4caf50;
+            --warning-color: #ff9800;
+            --danger-color: #f44336;
+            --gray-color: #757575;
+        }
+
+        body {
+            padding: 20px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f5f5f5;
+        }
+
+        /* Encabezado de sección */
+        .section-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        .section-title {
+            font-size: 24px;
+            font-weight: 600;
+            color: #333;
+            margin: 0;
+        }
+
+        /* Campo de búsqueda */
+        .search-container {
+            position: relative;
+            width: 300px;
+        }
+
+        .search-input {
+            width: 100%;
+            padding: 10px 15px 10px 40px;
+            border: 1px solid #ddd;
+            border-radius: 25px;
+            outline: none;
+            transition: all 0.3s;
+        }
+
+        .search-input:focus {
+            border-color: var(--primary-color);
+            box-shadow: 0 0 0 3px rgba(63, 81, 181, 0.25);
+        }
+
+        .search-icon {
+            position: absolute;
+            left: 15px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: #999;
+        }
+
+        /* Filtros de estado */
+        .filtros-estado {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        .filtro-btn {
+            padding: 8px 16px;
+            border-radius: 20px;
+            border: 1px solid #ddd;
+            background-color: white;
+            cursor: pointer;
+            transition: all 0.3s;
+            font-size: 14px;
+        }
+
+        .filtro-btn:hover {
+            background-color: #f5f5f5;
+        }
+
+        .filtro-btn.active {
+            background-color: var(--primary-color);
+            color: white;
+            border-color: var(--primary-color);
+        }
+
+        /* Botones */
+        .btn-crear-sala {
+            background-color: var(--primary-color);
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+
+        .btn-crear-sala:hover {
+            background-color: #303f9f;
+        }
+
+        .btn-crear-sala i {
+            margin-right: 8px;
+        }
+
+        /* Sala cards */
+        .sala-card {
+            border-radius: 0.5rem;
+            overflow: hidden;
+            box-shadow: 0 .15rem 1.75rem 0 rgba(58,59,69,.15);
+            margin-bottom: 1.5rem;
+            transition: transform 0.3s;
+        }
+        
+        .sala-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .sala-header {
+            padding: 0.75rem 1.25rem;
+            background-color: #f8f9fc;
+            border-bottom: 1px solid #e3e6f0;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        
+        .sala-header h5 {
+            margin-bottom: 0;
+            font-weight: 700;
+        }
+        
+        .sala-body {
+            background-color: white;
+            padding: 1.25rem;
+        }
+        
+        .sala-footer {
+            padding: 0.75rem 1.25rem;
+            background-color: #f8f9fc;
+            border-top: 1px solid #e3e6f0;
+        }
+        
+        .estado-badge {
+            padding: 0.25rem 0.5rem;
+            border-radius: 0.25rem;
+            font-size: 0.75rem;
+            font-weight: 700;
+        }
+        
+        .estado-activa {
+            background-color: rgba(28, 200, 138, 0.2);
+            color: #1cc88a;
+        }
+        
+        .estado-inactiva {
+            background-color: rgba(133, 135, 150, 0.2);
+            color: #858796;
+        }
+        
+        .estado-proceso {
+            background-color: rgba(246, 194, 62, 0.2);
+            color: #f6c23e;
+        }
+        
+        #juegoContainer {
+            background-color: white;
+            border-radius: 0.5rem;
+            box-shadow: 0 .15rem 1.75rem 0 rgba(58,59,69,.15);
+            padding: 1.5rem;
+            margin-top: 1.5rem;
+            display: none;
+        }
+
+        /* Modal para crear sala */
+        .modal-content {
+            border-radius: 0.5rem;
+            border: none;
+        }
+        
+        .modal-header {
+            background-color: var(--primary-color);
+            color: white;
+            border-top-left-radius: 0.5rem;
+            border-top-right-radius: 0.5rem;
+        }
+        
+        .tipo-sala-option {
+            border: 2px solid #e3e6f0;
+            border-radius: 0.5rem;
+            padding: 1rem;
+            margin-bottom: 1rem;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        
+        .tipo-sala-option:hover,
+        .tipo-sala-option.selected {
+            border-color: var(--primary-color);
+            background-color: rgba(78, 115, 223, 0.1);
+        }
+        
+        .tipo-sala-option i {
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+            color: var(--primary-color);
+        }
+
+        /* Checkbox para modos de juego */
+        .modos-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 15px;
+        }
+        
+        .modo-check {
+            display: flex;
+            flex-direction: column;
+            padding: 8px 15px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: all 0.2s;
+            width: calc(33.33% - 10px);
+        }
+        
+        .modo-check:hover {
+            background-color: #f8f9fc;
+        }
+        
+        .modo-check.selected {
+            background-color: rgba(63, 81, 181, 0.1);
+            border-color: var(--primary-color);
+        }
+        
+        .modo-check input[type="checkbox"] {
+            margin-right: 8px;
+        }
+
+        .precio-modo {
+            margin-top: 8px;
+            width: 100%;
+        }
+
+        /* Notificación */
+        .notificacion {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: var(--success-color);
+            color: white;
+            padding: 15px 25px;
+            border-radius: 4px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            transform: translateY(100px);
+            opacity: 0;
+            transition: all 0.3s;
+            z-index: 1050;
+        }
+        
+        .notificacion.show {
+            transform: translateY(0);
+            opacity: 1;
+        }
+
+        /* Botón eliminar */
+        .btn-eliminar {
+            background-color: var(--danger-color);
+            color: white;
+        }
+
+        .btn-eliminar:hover {
+            background-color: #d32f2f;
+            color: white;
+        }
+
+        /* Estilo para confirmar eliminación */
+        .confirmar-eliminar {
+            animation: pulsar 1s infinite;
+        }
+
+        @keyframes pulsar {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+
+        /* Resumen modos precios */
+        .modo-precio-item {
+            display: flex;
+            justify-content: space-between;
+            padding: 5px 0;
+            border-bottom: 1px dashed #eee;
+        }
+
+        .modo-precio-total {
+            font-weight: bold;
+            margin-top: 10px;
+            text-align: right;
+        }
+    
+
+
+
+        

@@ -1,0 +1,109 @@
+
+        body {
+            margin: 0;
+            padding: 20px;
+            background-color: #f8f9fa;
+        }
+        
+        /* Estilos adicionales para los tipos de sala */
+        .tipo-sala-option {
+            border: 2px solid #e9ecef;
+            border-radius: 8px;
+            padding: 15px 10px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            margin-bottom: 15px;
+            height: 100%;
+        }
+        
+        .tipo-sala-option:hover {
+            border-color: #6c757d;
+            background-color: #f8f9fa;
+        }
+        
+        .tipo-sala-option.selected {
+            border-color: #0d6efd;
+            background-color: rgba(13, 110, 253, 0.1);
+        }
+        
+        .tipo-sala-option i {
+            font-size: 2rem;
+            margin-bottom: 10px;
+            display: block;
+        }
+        
+        /* Iconos de tipos específicos */
+        .tipo-sala-option[data-tipo="vip"] i {
+            color: #8e44ad;
+        }
+        
+        .tipo-sala-option[data-tipo="premium"] i {
+            color: #f39c12;
+        }
+        
+        .tipo-sala-option[data-tipo="estandar"] i {
+            color: #27ae60;
+        }
+        
+        .tipo-sala-option[data-tipo="familiar"] i {
+            color: #3498db;
+        }
+        
+        .tipo-sala-option[data-tipo="express"] i {
+            color: #e74c3c;
+        }
+        
+        .tipo-sala-option[data-tipo="principiante"] i {
+            color: #2ecc71;
+        }
+        
+        .tipo-sala-option[data-tipo="tematica"] i {
+            color: #9b59b6;
+        }
+        
+        .tipo-sala-option[data-tipo="especial"] i {
+            color: #d35400;
+        }
+        
+        /* Estilos para los modos de juego */
+        .modos-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 15px;
+        }
+        
+        .modo-check {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 10px;
+            padding: 10px;
+            border: 1px solid #dee2e6;
+            border-radius: 6px;
+        }
+
+        .header-container {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .form-container {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .footer-buttons {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            margin-top: 20px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            text-align: right;
+        }
+        
+    
